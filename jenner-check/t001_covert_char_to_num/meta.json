@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_covert_char_to_num",
+  "source_file": "Covert_Char_to_Num.sas",
+  "source_blob_sha": "5eae22a19c7ccb913f59a24bce36309ee2787a19",
+  "source_commit": "d93128ba66beb441ad1e8e2fb1941d20f565cb3d",
+  "notes": "Self-contained: inline DATALINES build QuoteDetails_OtherOutputs, then OtherOutPrep2 filters names in ('STEFFI','EDBERG') and converts char Value to numeric Val1 via input(Value,10.2). No substitution needed; added a trailing PROC PRINT so the conversion result is visible in the listing (original DATA-step logic and PROC options otherwise untouched)."
+}

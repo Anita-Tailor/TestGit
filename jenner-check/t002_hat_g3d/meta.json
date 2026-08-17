@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hat_g3d",
+  "source_file": "Hat.sas",
+  "source_blob_sha": "b7b59494fa63a7d8dccb90dc5532c9fba629ba5a",
+  "source_commit": "d93128ba66beb441ad1e8e2fb1941d20f565cb3d",
+  "notes": "PROC G3D surface plot of z=sin(sqrt(x^2+y^2)) rendered to SVG via ODS listing + goptions device=SVG. Substitution: the hardcoded absolute output path (filename svgout '/home/sukaxt/ATGIT/hat.svg') was rewritten to a relative ./output/hat.svg so the script runs outside the author's machine. All PROC G3D options, the data-generating DO loops, and the plot statement are byte-identical to the source (only whitespace normalized)."
+}

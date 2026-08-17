@@ -1,0 +1,22 @@
+
+     Value    Name        Val1
+----------  ------  ----------
+243.46      STEFFI      243.46
+3042.37     STEFFI     3042.37
+1.42        STEFFI        1.42
+0.04        STEFFI        0.04
+0.01        STEFFI        0.01
+697.55      STEFFI      697.55
+7628.22     STEFFI     7628.22
+1619.2      STEFFI      1619.2
+1330.1      STEFFI      1330.1
+0.09        STEFFI        0.09
+13.09       STEFFI       13.09
+140.34      STEFFI      140.34
+6258997.99  STEFFI  6258997.99
+7099830.75  STEFFI  7099830.75
+1619.2      STEFFI      1619.2
+599745.26   STEFFI   599745.26
+89.94       STEFFI       89.94
+50          STEFFI         0.5
+

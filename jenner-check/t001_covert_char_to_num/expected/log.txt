@@ -1,0 +1,21 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA QuoteDetails_OtherOutputs
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote QuoteDetails_OtherOutputs (18 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA OtherOutPrep2
+
+
+NOTE: Read 18 rows from work.QuoteDetails_OtherOutputs.
+NOTE: Wrote OtherOutPrep2 (18 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=OtherOutPrep2
+
+NOTE: PROC PRINT completed: 18 observations printed, 3 variables

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T20:26:00Z",
+  "_captured_run_id": "r_5b1ca39e8b254082bf57eecb2986ce31",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Fileref SVGOUT assigned to ./output/hat.svg.",
+    "NOTE: Wrote hat (100 rows, 3 columns).",
+    "NOTE: PROC G3D data=hat",
+    "NOTE: ODS plot written: g3d_surface.spec.json"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
